@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -17,7 +18,7 @@
     <link rel="stylesheet" href="assets/css/tablas.css">
     <link rel="stylesheet" href="assets/css/formularios.css">
 </head>
-<a href="catalogo.html" aria-current="page">Catálogo y préstamos</a>
+
 <body>
 <a href="#contenido">Saltar al contenido</a>
 
@@ -40,7 +41,7 @@
 <nav>
     <ul>
         <li><a href="index.html">Préstamo a domicilio</a></li>
-        <li><a href="catalogo.html">Catálogo y préstamos</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo y préstamos</a></li>
         <li><a href="prestamo.html">Solicitar un préstamo</a></li>
     </ul>
 </nav>
@@ -57,10 +58,8 @@
                 </caption>
 
                 <colgroup span="3"></colgroup>
-
                 <colgroup span="1"></colgroup>
-
-                <colgroup span="2"></colgroup>          
+                <colgroup span="2"></colgroup>
 
                 <thead>
                     <tr>
@@ -105,7 +104,7 @@
                         <td>2024</td>
                         <td headers="ej-sala">1</td>
                         <td headers="ej-dom ej-dom-total">2</td>
-                        <td headers="ej-dom ej-dom-disp">0</td>
+                        <td headers="ej-dom ej-dom-disp" class="agotado">0</td>
                     </tr>
 
                     <tr>
@@ -141,8 +140,6 @@
                         <td headers="ej-dom ej-dom-disp">1</td>
                     </tr>
                 </tbody>
-
-
             </table>
 
         </div>
@@ -202,7 +199,7 @@
                                 27 nov. 2026
                             </time>
                         </td>
-                        <td>3 de 3</td>
+                        <td class="limite">3 de 3</td>
                     </tr>
                 </tbody>
 
@@ -238,5 +235,6 @@
 
     <p>Los datos mostrados en este sitio son ficticios para fines académicos.</p>
 </footer>
+
 </body>
 </html>
